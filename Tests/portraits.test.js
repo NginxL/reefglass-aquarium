@@ -1,31 +1,49 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict');
-const fs=require('node:fs'),path=require('node:path');
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const {species}=require('../Aquarium/tank.js');
 
 const artDir=path.join(__dirname,'..','Aquarium','Art');
 const localFishPath=path.join(artDir,'local-fish.js');
 
-// Embedded portraits live in local-fish.js as a browser global. Read the
-// source and collect the keys without executing it (it touches `window`).
-function embeddedPortraitKeys(){
+// Evaluate the bundled browser script with a stub `window` and return the
+// populated `window.localFishSkins` map. This only records keys that are
+// actually executed (comments and non-executed text are ignored).
+function embeddedPortraits(){
   const src=fs.readFileSync(localFishPath,'utf8');
-  const keys=new Set();
-  const re=/["']([a-z0-9-]+)["']\s*:\s*"data:image\/webp;base64,/g;
-  let m;
-  while((m=re.exec(src)))keys.add(m[1]);
-  return keys;
+  const sandbox={ window:{} };
+  vm.createContext(sandbox);
+  vm.runInContext(src,sandbox);
+  return sandbox.window.localFishSkins||{};
 }
 
-test('every fish has an embedded portrait and a standalone WebP on disk',()=>{
-  const embedded=embeddedPortraitKeys();
+// A valid WebP starts with the RIFF container and a WEBP form type.
+function isWebp(bytes){
+  return bytes.length>12
+    && bytes.toString('ascii',0,4)==='RIFF'
+    && bytes.toString('ascii',8,12)==='WEBP';
+}
+
+function decodeDataUrl(dataUrl){
+  const comma=dataUrl.indexOf(',');
+  if(comma<0)return null;
+  const meta=dataUrl.slice(0,comma);
+  const body=dataUrl.slice(comma+1);
+  if(!/;base64$/i.test(meta))return null;
+  return Buffer.from(body,'base64');
+}
+
+test('every fish has a decodable embedded portrait and a standalone WebP on disk',()=>{
+  const embedded=embeddedPortraits();
   const missingWebp=[];
-  const missingEmbedded=[];
+  const badEmbedded=[];
   for(const type of Object.keys(species)){
     const webp=path.join(artDir,type+'.webp');
-    if(!fs.existsSync(webp))missingWebp.push(type);
-    if(!embedded.has(type))missingEmbedded.push(type);
+    if(!fs.existsSync(webp)||!isWebp(fs.readFileSync(webp)))missingWebp.push(type);
+    const dataUrl=embedded[type];
+    const bytes=typeof dataUrl==='string'?decodeDataUrl(dataUrl):null;
+    if(!bytes||!isWebp(bytes))badEmbedded.push(type);
   }
-  assert.deepEqual(missingWebp,[],'missing WebP portraits: '+missingWebp.join(', '));
-  assert.deepEqual(missingEmbedded,[],'missing embedded portraits: '+missingEmbedded.join(', '));
+  assert.deepEqual(missingWebp,[],'missing or invalid WebP portraits: '+missingWebp.join(', '));
+  assert.deepEqual(badEmbedded,[],'missing or invalid embedded portraits: '+badEmbedded.join(', '));
 });
