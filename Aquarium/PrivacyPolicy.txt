@@ -1,0 +1,5 @@
+Reefglass runs offline. It has no account, advertising, analytics or tracking.
+
+Your aquarium, simulation progress and sound preferences are stored on your device. Reefglass does not send them to the project.
+
+On iPhone, selecting Read Online opens this policy on GitHub in your browser.

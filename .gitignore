@@ -1,0 +1,16 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcresult
+
+/Reefglass.app/
+build/
+*.xcarchive/
+*.ipa
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+tank.json

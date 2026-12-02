@@ -1,0 +1,699 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		22E63A7BFF57F6644C4EF95E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DA3FBF9D92464009CBBCB0CA /* PrivacyInfo.xcprivacy */; };
+		33A4A9662FD7E5B20AF3C826 /* RendererShaders.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF832B86B884D981C32E239 /* RendererShaders.swift */; };
+		44E06093AE6031186AE60A8D /* Aquarium in Resources */ = {isa = PBXBuildFile; fileRef = A576CEA853AFE9A87304992A /* Aquarium */; };
+		48C0F2B51FE77B4A4192320C /* TVApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B8A7E833B331FFE93537E80 /* TVApp.swift */; };
+		60A89515CAB4C2973EEF498A /* TVTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 941F7B14D24D7D8AA18C30CA /* TVTests.swift */; };
+		65B74F25D2F358C60153E0BD /* Aquarium in Resources */ = {isa = PBXBuildFile; fileRef = A576CEA853AFE9A87304992A /* Aquarium */; };
+		7BE50E2F35BC446058185747 /* ReefScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D3A47660AA5D145FDD66D4A /* ReefScene.swift */; };
+		8975E3A6E8A18210C07F837D /* AquariumFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 808956610A69CF3913AB8FA6 /* AquariumFiles.swift */; };
+		8AF69CE79772D3B12E2A2A00 /* young-lemonpeel.webp in Resources */ = {isa = PBXBuildFile; fileRef = D2F5FD96958EB311D42C7E00 /* young-lemonpeel.webp */; };
+		B1221B7DEEC9CA542F562F95 /* ReefglassPhone.swift in Sources */ = {isa = PBXBuildFile; fileRef = D69C5D0B7C2A782AE698E648 /* ReefglassPhone.swift */; };
+		BEF105ACA08623C4BA5C543C /* TVCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BCDC4263EDB61A29657D5B7 /* TVCatalog.swift */; };
+		D07F817A5D802F4561132867 /* young-kole-tang.webp in Resources */ = {isa = PBXBuildFile; fileRef = 1A7014DA79BA304FFD83CF1B /* young-kole-tang.webp */; };
+		D16D949089048024C01ECACC /* young-purple-tang.webp in Resources */ = {isa = PBXBuildFile; fileRef = 6BCC1215EA628A05615FE7F3 /* young-purple-tang.webp */; };
+		D5CB84128D60DF02700D4D45 /* young-cardinal.webp in Resources */ = {isa = PBXBuildFile; fileRef = B22861933BE284E9B8E8576E /* young-cardinal.webp */; };
+		DC1E2A9A2013A37EC9EB1375 /* TV.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 402F75D4C4F36207959DD006 /* TV.xcassets */; };
+		DC9E38CD766890D98D0759C5 /* TVSurf.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F8D9B701FFE8C598F9C1F78 /* TVSurf.swift */; };
+		DDB65830855C7C095B191C75 /* TVTank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50DA73925707BE6F0398D235 /* TVTank.swift */; };
+		E3EDCE78EF4DE6F91AB52FB0 /* RendererBridge.js in Resources */ = {isa = PBXBuildFile; fileRef = 571DE5E408CAFFC6096DEA08 /* RendererBridge.js */; };
+		F2CFD1421D8BCCAB37389368 /* iPhoneTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9413D79DDACED92756B38EF8 /* iPhoneTests.swift */; };
+		F4BED675B953A63D29A313D1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DA3FBF9D92464009CBBCB0CA /* PrivacyInfo.xcprivacy */; };
+		F5AA327C4409EFFAEB903B89 /* iPhone.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E3C8D8AEA42FC073FD856AAD /* iPhone.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		49FBC48D780C73E3DFC6F039 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4D398C9269C48BAE41C4A1F7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 47CDC4983954329B1FC913E0;
+			remoteInfo = "Reefglass iPhone";
+		};
+		ABA0A000FAD1F8BB265DD5A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4D398C9269C48BAE41C4A1F7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9912AF5EE30904C5A1B7F894;
+			remoteInfo = "Reefglass TV";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		009C5BE82705E4AA1FD1A27E /* Reefglass.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Reefglass.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A7014DA79BA304FFD83CF1B /* young-kole-tang.webp */ = {isa = PBXFileReference; path = "young-kole-tang.webp"; sourceTree = "<group>"; };
+		1BCDC4263EDB61A29657D5B7 /* TVCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVCatalog.swift; sourceTree = "<group>"; };
+		346E37D0C0BCBFCAAEA4898F /* Reefglass.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Reefglass.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		402F75D4C4F36207959DD006 /* TV.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = TV.xcassets; sourceTree = "<group>"; };
+		4B8A7E833B331FFE93537E80 /* TVApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVApp.swift; sourceTree = "<group>"; };
+		50DA73925707BE6F0398D235 /* TVTank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVTank.swift; sourceTree = "<group>"; };
+		571DE5E408CAFFC6096DEA08 /* RendererBridge.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = RendererBridge.js; sourceTree = "<group>"; };
+		5F8D9B701FFE8C598F9C1F78 /* TVSurf.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVSurf.swift; sourceTree = "<group>"; };
+		6BCC1215EA628A05615FE7F3 /* young-purple-tang.webp */ = {isa = PBXFileReference; path = "young-purple-tang.webp"; sourceTree = "<group>"; };
+		808956610A69CF3913AB8FA6 /* AquariumFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AquariumFiles.swift; sourceTree = "<group>"; };
+		90C66E1A83C71C971B039D0F /* Reefglass TV Tests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = "Reefglass TV Tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9413D79DDACED92756B38EF8 /* iPhoneTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPhoneTests.swift; sourceTree = "<group>"; };
+		941F7B14D24D7D8AA18C30CA /* TVTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVTests.swift; sourceTree = "<group>"; };
+		9D3A47660AA5D145FDD66D4A /* ReefScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReefScene.swift; sourceTree = "<group>"; };
+		A576CEA853AFE9A87304992A /* Aquarium */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Aquarium; sourceTree = SOURCE_ROOT; };
+		B22861933BE284E9B8E8576E /* young-cardinal.webp */ = {isa = PBXFileReference; path = "young-cardinal.webp"; sourceTree = "<group>"; };
+		D2F5FD96958EB311D42C7E00 /* young-lemonpeel.webp */ = {isa = PBXFileReference; path = "young-lemonpeel.webp"; sourceTree = "<group>"; };
+		D69C5D0B7C2A782AE698E648 /* ReefglassPhone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReefglassPhone.swift; sourceTree = "<group>"; };
+		DA3FBF9D92464009CBBCB0CA /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		DEBED6FF2C0945CB931A5FBD /* Reefglass iPhone Tests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = "Reefglass iPhone Tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E3C8D8AEA42FC073FD856AAD /* iPhone.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = iPhone.xcassets; sourceTree = "<group>"; };
+		EDF832B86B884D981C32E239 /* RendererShaders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RendererShaders.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0560D0ADA498A32D3B43F56F /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				808956610A69CF3913AB8FA6 /* AquariumFiles.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		22E6D93713DD206321E71244 /* iPhone */ = {
+			isa = PBXGroup;
+			children = (
+				D69C5D0B7C2A782AE698E648 /* ReefglassPhone.swift */,
+			);
+			path = iPhone;
+			sourceTree = "<group>";
+		};
+		2E28C02D9327EF647969A6B0 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				9413D79DDACED92756B38EF8 /* iPhoneTests.swift */,
+				941F7B14D24D7D8AA18C30CA /* TVTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		38F40A4AAE559B844852C583 = {
+			isa = PBXGroup;
+			children = (
+				A576CEA853AFE9A87304992A /* Aquarium */,
+				477FA829B207210423E43EAA /* Apple */,
+				B6AFC91EFAF5BE14E06E7322 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		477FA829B207210423E43EAA /* Apple */ = {
+			isa = PBXGroup;
+			children = (
+				DA3FBF9D92464009CBBCB0CA /* PrivacyInfo.xcprivacy */,
+				731532DE096A3BA664AB53DF /* Artwork */,
+				22E6D93713DD206321E71244 /* iPhone */,
+				0560D0ADA498A32D3B43F56F /* Shared */,
+				2E28C02D9327EF647969A6B0 /* Tests */,
+				6DB7A7988F02CF5ABE3A764B /* TV */,
+			);
+			path = Apple;
+			sourceTree = "<group>";
+		};
+		6DB7A7988F02CF5ABE3A764B /* TV */ = {
+			isa = PBXGroup;
+			children = (
+				9D3A47660AA5D145FDD66D4A /* ReefScene.swift */,
+				571DE5E408CAFFC6096DEA08 /* RendererBridge.js */,
+				EDF832B86B884D981C32E239 /* RendererShaders.swift */,
+				4B8A7E833B331FFE93537E80 /* TVApp.swift */,
+				1BCDC4263EDB61A29657D5B7 /* TVCatalog.swift */,
+				5F8D9B701FFE8C598F9C1F78 /* TVSurf.swift */,
+				50DA73925707BE6F0398D235 /* TVTank.swift */,
+				B22861933BE284E9B8E8576E /* young-cardinal.webp */,
+				1A7014DA79BA304FFD83CF1B /* young-kole-tang.webp */,
+				D2F5FD96958EB311D42C7E00 /* young-lemonpeel.webp */,
+				6BCC1215EA628A05615FE7F3 /* young-purple-tang.webp */,
+			);
+			path = TV;
+			sourceTree = "<group>";
+		};
+		731532DE096A3BA664AB53DF /* Artwork */ = {
+			isa = PBXGroup;
+			children = (
+				E3C8D8AEA42FC073FD856AAD /* iPhone.xcassets */,
+				402F75D4C4F36207959DD006 /* TV.xcassets */,
+			);
+			path = Artwork;
+			sourceTree = "<group>";
+		};
+		B6AFC91EFAF5BE14E06E7322 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DEBED6FF2C0945CB931A5FBD /* Reefglass iPhone Tests.xctest */,
+				90C66E1A83C71C971B039D0F /* Reefglass TV Tests.xctest */,
+				346E37D0C0BCBFCAAEA4898F /* Reefglass.app */,
+				009C5BE82705E4AA1FD1A27E /* Reefglass.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3FAD6ED7285D5410D05E5FE8 /* Reefglass iPhone Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37A17892E60E5AAD5C9B5B31 /* Build configuration list for PBXNativeTarget "Reefglass iPhone Tests" */;
+			buildPhases = (
+				BE0B8F1A10BE775EC732EC8D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B604FD64623F48154549C170 /* PBXTargetDependency */,
+			);
+			name = "Reefglass iPhone Tests";
+			packageProductDependencies = (
+			);
+			productName = "Reefglass iPhone Tests";
+			productReference = DEBED6FF2C0945CB931A5FBD /* Reefglass iPhone Tests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		47CDC4983954329B1FC913E0 /* Reefglass iPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B1338D6273E1F93E96D001E /* Build configuration list for PBXNativeTarget "Reefglass iPhone" */;
+			buildPhases = (
+				943590AD59D1193B0B8C85EA /* Sources */,
+				02AA29BC9AA3D411977A7F39 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Reefglass iPhone";
+			packageProductDependencies = (
+			);
+			productName = "Reefglass iPhone";
+			productReference = 009C5BE82705E4AA1FD1A27E /* Reefglass.app */;
+			productType = "com.apple.product-type.application";
+		};
+		697121491A8961D9307ECB5C /* Reefglass TV Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F810CB1A373F0B7BA6705B0B /* Build configuration list for PBXNativeTarget "Reefglass TV Tests" */;
+			buildPhases = (
+				44388CAEA2DCCE7007F9351B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				80777A74C52AA3BF8B9ADA86 /* PBXTargetDependency */,
+			);
+			name = "Reefglass TV Tests";
+			packageProductDependencies = (
+			);
+			productName = "Reefglass TV Tests";
+			productReference = 90C66E1A83C71C971B039D0F /* Reefglass TV Tests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		9912AF5EE30904C5A1B7F894 /* Reefglass TV */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C3F9A364DFDE0C2B24364B68 /* Build configuration list for PBXNativeTarget "Reefglass TV" */;
+			buildPhases = (
+				45B3971B20A27BD7C3BD6FDB /* Sources */,
+				F56890DEE30D1299E3870C80 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Reefglass TV";
+			packageProductDependencies = (
+			);
+			productName = "Reefglass TV";
+			productReference = 346E37D0C0BCBFCAAEA4898F /* Reefglass.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4D398C9269C48BAE41C4A1F7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					3FAD6ED7285D5410D05E5FE8 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 47CDC4983954329B1FC913E0;
+					};
+					47CDC4983954329B1FC913E0 = {
+						ProvisioningStyle = Automatic;
+					};
+					697121491A8961D9307ECB5C = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 9912AF5EE30904C5A1B7F894;
+					};
+					9912AF5EE30904C5A1B7F894 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 034180395C0A255E1E34B661 /* Build configuration list for PBXProject "Reefglass" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 38F40A4AAE559B844852C583;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B6AFC91EFAF5BE14E06E7322 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9912AF5EE30904C5A1B7F894 /* Reefglass TV */,
+				697121491A8961D9307ECB5C /* Reefglass TV Tests */,
+				47CDC4983954329B1FC913E0 /* Reefglass iPhone */,
+				3FAD6ED7285D5410D05E5FE8 /* Reefglass iPhone Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		02AA29BC9AA3D411977A7F39 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65B74F25D2F358C60153E0BD /* Aquarium in Resources */,
+				F4BED675B953A63D29A313D1 /* PrivacyInfo.xcprivacy in Resources */,
+				F5AA327C4409EFFAEB903B89 /* iPhone.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F56890DEE30D1299E3870C80 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44E06093AE6031186AE60A8D /* Aquarium in Resources */,
+				22E63A7BFF57F6644C4EF95E /* PrivacyInfo.xcprivacy in Resources */,
+				E3EDCE78EF4DE6F91AB52FB0 /* RendererBridge.js in Resources */,
+				DC1E2A9A2013A37EC9EB1375 /* TV.xcassets in Resources */,
+				D5CB84128D60DF02700D4D45 /* young-cardinal.webp in Resources */,
+				D07F817A5D802F4561132867 /* young-kole-tang.webp in Resources */,
+				8AF69CE79772D3B12E2A2A00 /* young-lemonpeel.webp in Resources */,
+				D16D949089048024C01ECACC /* young-purple-tang.webp in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		44388CAEA2DCCE7007F9351B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60A89515CAB4C2973EEF498A /* TVTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45B3971B20A27BD7C3BD6FDB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7BE50E2F35BC446058185747 /* ReefScene.swift in Sources */,
+				33A4A9662FD7E5B20AF3C826 /* RendererShaders.swift in Sources */,
+				48C0F2B51FE77B4A4192320C /* TVApp.swift in Sources */,
+				BEF105ACA08623C4BA5C543C /* TVCatalog.swift in Sources */,
+				DC9E38CD766890D98D0759C5 /* TVSurf.swift in Sources */,
+				DDB65830855C7C095B191C75 /* TVTank.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		943590AD59D1193B0B8C85EA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8975E3A6E8A18210C07F837D /* AquariumFiles.swift in Sources */,
+				B1221B7DEEC9CA542F562F95 /* ReefglassPhone.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE0B8F1A10BE775EC732EC8D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2CFD1421D8BCCAB37389368 /* iPhoneTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		80777A74C52AA3BF8B9ADA86 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9912AF5EE30904C5A1B7F894 /* Reefglass TV */;
+			targetProxy = ABA0A000FAD1F8BB265DD5A7 /* PBXContainerItemProxy */;
+		};
+		B604FD64623F48154549C170 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 47CDC4983954329B1FC913E0 /* Reefglass iPhone */;
+			targetProxy = 49FBC48D780C73E3DFC6F039 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		12719FC73844DB9B2628AC0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 16.0;
+			};
+			name = Release;
+		};
+		3D7637B07CBA438243B84C14 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = Reefglass;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.reefglass.aquarium;
+				PRODUCT_NAME = Reefglass;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		42DF517D43A7928DF2DD24A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ReefTV;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				INFOPLIST_KEY_CFBundleDisplayName = Reefglass;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.reefglass.aquarium;
+				PRODUCT_NAME = Reefglass;
+				SDKROOT = appletvos;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Release;
+		};
+		4DE3FF03D5423E54D2A44E44 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = Reefglass;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.reefglass.aquarium;
+				PRODUCT_NAME = Reefglass;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7462921F0FF12831A9938816 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ReefTV;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				INFOPLIST_KEY_CFBundleDisplayName = Reefglass;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.reefglass.aquarium;
+				PRODUCT_NAME = Reefglass;
+				SDKROOT = appletvos;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Debug;
+		};
+		848CE538A2562AF981E4751E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "studio.reefglass.tv-tests";
+				SDKROOT = appletvos;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = "Reefglass TV";
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
+		989B706DE47B0EF6DC98BBAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "studio.reefglass.tv-tests";
+				SDKROOT = appletvos;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = "Reefglass TV";
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		D69E8001D1D55EF3B588E638 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 16.0;
+			};
+			name = Debug;
+		};
+		D8643CD9D9AF04D6251BE436 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "studio.reefglass.iphone-tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = "Reefglass iPhone";
+			};
+			name = Release;
+		};
+		EB3FC1036A126432D3639E9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "studio.reefglass.iphone-tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = "Reefglass iPhone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		034180395C0A255E1E34B661 /* Build configuration list for PBXProject "Reefglass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D69E8001D1D55EF3B588E638 /* Debug */,
+				12719FC73844DB9B2628AC0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2B1338D6273E1F93E96D001E /* Build configuration list for PBXNativeTarget "Reefglass iPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D7637B07CBA438243B84C14 /* Debug */,
+				4DE3FF03D5423E54D2A44E44 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		37A17892E60E5AAD5C9B5B31 /* Build configuration list for PBXNativeTarget "Reefglass iPhone Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB3FC1036A126432D3639E9E /* Debug */,
+				D8643CD9D9AF04D6251BE436 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C3F9A364DFDE0C2B24364B68 /* Build configuration list for PBXNativeTarget "Reefglass TV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7462921F0FF12831A9938816 /* Debug */,
+				42DF517D43A7928DF2DD24A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F810CB1A373F0B7BA6705B0B /* Build configuration list for PBXNativeTarget "Reefglass TV Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				989B706DE47B0EF6DC98BBAF /* Debug */,
+				848CE538A2562AF981E4751E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4D398C9269C48BAE41C4A1F7 /* Project object */;
+}

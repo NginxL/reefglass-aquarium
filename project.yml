@@ -1,0 +1,88 @@
+name: Reefglass
+options:
+  deploymentTarget:
+    iOS: "16.0"
+    tvOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CURRENT_PROJECT_VERSION: "1"
+    MARKETING_VERSION: "1.0"
+    GENERATE_INFOPLIST_FILE: YES
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targetTemplates:
+  AquariumApp:
+    type: application
+    productName: Reefglass
+    sources:
+      - path: Apple/PrivacyInfo.xcprivacy
+      - path: Aquarium
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_NAME: Reefglass
+        PRODUCT_BUNDLE_IDENTIFIER: studio.reefglass.aquarium
+        INFOPLIST_KEY_CFBundleDisplayName: Reefglass
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.entertainment
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+targets:
+  Reefglass iPhone:
+    templates: [AquariumApp]
+    platform: iOS
+    sources:
+      - Apple/iPhone
+      - Apple/Shared
+      - Apple/Artwork/iPhone.xcassets
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+    scheme:
+      testTargets:
+        - Reefglass iPhone Tests
+  Reefglass TV:
+    templates: [AquariumApp]
+    platform: tvOS
+    sources:
+      - Apple/TV
+      - Apple/Artwork/TV.xcassets
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "3"
+        ASSETCATALOG_COMPILER_APPICON_NAME: ReefTV
+    scheme:
+      testTargets:
+        - Reefglass TV Tests
+  Reefglass iPhone Tests:
+    type: bundle.ui-testing
+    deploymentTarget: "17.0"
+    platform: iOS
+    sources:
+      - path: Apple/Tests/iPhoneTests.swift
+    dependencies:
+      - target: Reefglass iPhone
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: studio.reefglass.iphone-tests
+        TEST_TARGET_NAME: Reefglass iPhone
+  Reefglass TV Tests:
+    type: bundle.ui-testing
+    deploymentTarget: "17.0"
+    platform: tvOS
+    sources:
+      - path: Apple/Tests/TVTests.swift
+    dependencies:
+      - target: Reefglass TV
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "3"
+        PRODUCT_BUNDLE_IDENTIFIER: studio.reefglass.tv-tests
+        TEST_TARGET_NAME: Reefglass TV

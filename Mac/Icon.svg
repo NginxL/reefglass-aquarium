@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs><linearGradient id="sea" x2=".8" y2="1"><stop stop-color="#346767"/><stop offset=".52" stop-color="#173638"/><stop offset="1" stop-color="#0c202a"/></linearGradient><linearGradient id="coral" x2=".6" y2="1"><stop stop-color="#e3ede0"/><stop offset="1" stop-color="#88ceb2"/></linearGradient></defs>
+<rect x="56" y="56" width="912" height="912" rx="207" fill="url(#sea)" stroke="#568382" stroke-width="4"/>
+<g fill="none" stroke="url(#coral)" stroke-width="33" stroke-linecap="round" stroke-linejoin="round">
+<path d="M505 785V310m0 325c-130 0-194-101-194-212v-74m194 181c115 0 191-104 191-210v-76M311 514c-75 0-115-65-115-134m308 69c-66 0-106-60-106-118v-66m298 147c78 0 121-55 121-124m-312 78c70 0 107-68 107-144v-22M505 765c-114 0-179 14-265 51m265-51c105 0 177 16 258 51"/>
+</g></svg>
