@@ -85,7 +85,7 @@ With Xcode or the Xcode Command Line Tools installed, run the following from thi
 open Reefglass.app
 ```
 
-For the motion, sizing and collection tests, run `node --test Tests/collection.test.js`. After building, run `./Tests/verify-mac.sh` to exercise the actual app in an isolated window. It checks reef cover, fish growth and coloration on both renderers, invertebrates, the collection picker, full screen, desktop menus, and quit/relaunch persistence. The script prints the location of its temporary captures, including a comparison at zero, six and twelve hours.
+For the motion, sizing, collection and portrait tests, run `node --test` from the repository root (this discovers every `Tests/*.test.js` file, including the offline portrait check). After building, run `./Tests/verify-mac.sh` to exercise the actual app in an isolated window. It checks reef cover, fish growth and coloration on both renderers, invertebrates, the collection picker, full screen, desktop menus, and quit/relaunch persistence. The script prints the location of its temporary captures, including a comparison at zero, six and twelve hours.
 
 Reefglass uses AppKit, the system WebKit, an animated reef image and textured 3D fish. The original reef and animal artwork was generated for this project with OpenAI ImageGen. The animation, interface symbols and app icon were created for Reefglass. [Artwork and prompts](ARTWORK.md)
 
