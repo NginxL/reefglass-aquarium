@@ -182,7 +182,8 @@ function library(open){
   $('library').hidden=!open;$('picker').setAttribute('aria-expanded',String(open));wake();
   if(open){updateClock();refresh();$('close').focus({preventScroll:true});}
 }
-$('picker').onclick=()=>library($('library').hidden);$('close').onclick=()=>{library(false);$('picker').focus();};
+function closeLibrary(){library(false);$('picker').focus();}
+$('picker').onclick=()=>library($('library').hidden);$('close').onclick=closeLibrary;
 function showMode(){
   const drift=!!state.drift;
   $('reef-mode').value=drift?'drift':'home';$('reef-title').textContent=drift?'Drifting Reef':'Coral Lagoon';
@@ -224,7 +225,7 @@ window.addEventListener('pointermove',()=>{if(!quiet&&!desktop)wake();},{passive
 window.addEventListener('keydown',e=>{
   if(e.altKey||e.ctrlKey||e.metaKey||e.repeat||desktop || (['INPUT','SELECT'].includes(e.target.tagName) && e.key!=='Escape'))return;
   if(!quiet)wake();
-  if(e.key==='Escape'){if(quiet)setQuiet(false);else library(false);}
+  if(e.key==='Escape'){if(quiet)setQuiet(false);else if(!$('library').hidden)closeLibrary();}
   if(e.key.toLowerCase()==='h')setQuiet(!quiet);
   if(e.key.toLowerCase()==='f')fullscreen();
   if(e.key.toLowerCase()==='a'){setQuiet(false);library(true);}
