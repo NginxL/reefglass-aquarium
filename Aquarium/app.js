@@ -25,6 +25,7 @@ let data=window.savedTank;
 if(!host)try{data=JSON.parse(localStorage.getItem('reefglass-display-v2'));}catch{}
 const state=Reef.restore(data);
 let scene, quiet=false, desktop=false, idleTimer,toastTimer,desktopTimer;
+let saveFailed=false;
 // WebKit can suspend animation behind the desktop or lock screen. Sampling
 // elapsed session time on draw, interaction and save keeps growth independent
 // of frame rate, with no wall-clock catch-up while the app was closed.
@@ -36,7 +37,13 @@ function updateClock(){
 window.reefSnapshot=()=>{updateClock();return JSON.stringify(state);};
 function save(){
   const json=window.reefSnapshot();
-  if(host)post('save',json);else try{localStorage.setItem('reefglass-display-v2',json);}catch{}
+  if(host){post('save',json);return;}
+  let failed=false;
+  try{localStorage.setItem('reefglass-display-v2',json);}catch{failed=true;}
+  if(failed!==saveFailed){
+    saveFailed=failed;
+    $('save-warning').textContent=failed?'The browser could not save your reef. Changes will last only for this session.':'';
+  }
 }
 function notify(text,duration=2300){
   clearTimeout(toastTimer);$('toast').textContent=text;$('toast').hidden=false;
