@@ -105,7 +105,8 @@ function refresh(){
   $('pages').hidden=matches.length<=pageSize;
   $('previous-page').disabled=page===0;
   $('next-page').disabled=(page+1)*pageSize>=matches.length;
-  $('page-count').textContent=(page+1)+' / '+Math.ceil(matches.length/pageSize);
+  const pageCount=(page+1)+' / '+Math.ceil(matches.length/pageSize);
+  if($('page-count').textContent!==pageCount)$('page-count').textContent=pageCount;
 
   document.querySelectorAll('.card').forEach(el=>{
     const type=el.dataset.type,isFish=!!species[type],list=isFish?state.fish:state.inverts;
@@ -129,7 +130,13 @@ function refresh(){
     el.querySelector('.remove').setAttribute('aria-label','Remove one '+who);
     el.querySelector('.remove').disabled=!n;
   });
-  $('no-matches').hidden=matches.length>0;$('life-stage').hidden=group!=='fish';
+  const noMatches=$('no-matches');
+  if(matches.length){noMatches.hidden=true;noMatches.textContent='';}
+  else if(noMatches.hidden){
+    noMatches.hidden=false;
+    requestAnimationFrame(()=>{if(!noMatches.hidden)noMatches.textContent='No matching species.';});
+  }
+  $('life-stage').hidden=group!=='fish';
   $('growth-note').hidden=group!=='fish' || stage!=='young';
   for(const id of ['young','mature'])$(id).setAttribute('aria-pressed',String(id===stage));
   $('show-fish').setAttribute('aria-pressed',String(group==='fish'));
