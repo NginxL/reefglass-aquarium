@@ -177,6 +177,7 @@ for(const [id,step] of [['previous-page',-1],['next-page',1]])$(id).onclick=()=>
 };
 $('search-animals').oninput=refresh;
 for(const [id,next] of [['show-fish','fish'],['show-inverts','inverts']])$(id).onclick=()=>{
+  if(group===next)return;
   group=next;$('search-animals').value='';$('library').scrollTop=0;refresh();
 };
 for(const id of ['young','mature'])$(id).onclick=()=>{stage=id;refresh();};
