@@ -78,7 +78,8 @@ function refresh(){
   $('collection-total').textContent=$('population').textContent;
   const query=normalize($('search-animals').value.trim());
   const filterKey=[group,query,$('reef-rating').value].join('|');
-  if(filterKey!==lastFilter){
+  const filterChanged=filterKey!==lastFilter;
+  if(filterChanged){
     page=0;lastFilter=filterKey;
     matches=Object.keys(animals).filter(type=>{
       const animal=animals[type];
@@ -100,6 +101,7 @@ function refresh(){
       fragment.append(card);
     }
     $('cards').replaceChildren(fragment);
+    if(filterChanged)$('library').scrollTop=0;
   }
   $('pages').hidden=matches.length<=pageSize;
   $('previous-page').disabled=page===0;
