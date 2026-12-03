@@ -14,9 +14,8 @@ Reefglass is an offline saltwater aquarium simulator for macOS, iPhone and Apple
 
 Pick a change that fits the tools you have. Each issue includes a way to test the pull request.
 
-- Have a browser and a keyboard? [Return focus to Add animals after Escape closes the collection](https://github.com/opethlike/reefglass-aquarium/issues/1)
-- Prefer JavaScript? [Add a Node.js test for the offline fish portraits](https://github.com/opethlike/reefglass-aquarium/issues/2)
-- Have Xcode? [Make Apple TV search find names such as Haddon’s Carpet Anemone with or without an apostrophe](https://github.com/opethlike/reefglass-aquarium/issues/3)
+- Looking for a first change? See the open [good first issue](https://github.com/opethlike/reefglass-aquarium/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) list.
+- Want something a bit bigger? See the open [help wanted](https://github.com/opethlike/reefglass-aquarium/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) list.
 
 Fork the project, make a branch, and open a pull request that links the issue. Include the test command or the steps you tried.
 
