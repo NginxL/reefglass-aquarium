@@ -228,7 +228,7 @@ window.addEventListener('keydown',e=>{
   if(e.key==='Escape'){if(quiet)setQuiet(false);else if(!$('library').hidden)closeLibrary();}
   if(e.key.toLowerCase()==='h')setQuiet(!quiet);
   if(e.key.toLowerCase()==='f')fullscreen();
-  if(e.key.toLowerCase()==='a'){setQuiet(false);library(true);}
+  if(e.key.toLowerCase()==='a'&&!state.drift&&$('library').hidden){setQuiet(false);library(true);}
 });
 window.addEventListener('pagehide',save);
 let waterStage=$('reef');
