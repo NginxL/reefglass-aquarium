@@ -1,18 +1,25 @@
 # Reefglass
 
-Reefglass is an offline saltwater aquarium simulator for macOS, iPhone and Apple TV. Stock a coral reef with your own fish and invertebrates, or switch to **Drifting Reef** and watch visitors come and go. On a Mac you can let the aquarium swim behind your desktop icons.
+[![Try Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20in%20Browser-0e7490?style=flat-square)](https://opethlike.github.io/reefglass-aquarium/)
+[![Good First Issues](https://img.shields.io/github/issues/opethlike/reefglass-aquarium/good%20first%20issue?label=good%20first%20issues&color=22c55e&style=flat-square)](https://github.com/opethlike/reefglass-aquarium/labels/good%20first%20issue)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+
+Reefglass is an offline, zero-dependency saltwater aquarium simulator for browsers (WebGL + Canvas 2D), macOS, iPhone and Apple TV. Stock a coral reef with your own fish and invertebrates, or switch to **Drifting Reef** and watch visitors come and go. On a Mac you can let the aquarium swim behind your desktop icons.
+
+**[Try Reefglass live in your browser →](https://opethlike.github.io/reefglass-aquarium/)**
 
 ![A blue tang and clownfish swimming above coral in Reefglass](Reefglass%20Preview.jpg)
 
 ## Try the aquarium
 
-- **In a desktop browser**, download and extract the source, then open `Aquarium/index.html`. Select **Add animals**, search for a species, and add it to your reef. The browser preview runs locally and needs no account or API key. The browser preview saves your tank in that browser's own storage for the current profile, not in the Mac app's `tank.json`, so the two saves are separate. It may not persist in private browsing or after you clear site data.
+- **Live in your browser**, open **[opethlike.github.io/reefglass-aquarium](https://opethlike.github.io/reefglass-aquarium/)** — select **Add animals**, search for a species, and build your reef with no account or API key.
+- **Locally offline**, download and extract the source, then open `Aquarium/index.html`. Select **Add animals**, search for a species, and add it to your reef. The browser preview runs locally and needs no account or API key. The browser preview saves your tank in that browser's own storage for the current profile, not in the Mac app's `tank.json`, so the two saves are separate. It may not persist in private browsing or after you clear site data.
 - **On a Mac**, build the desktop app with `./build.sh`, then run `open Reefglass.app`. This requires Xcode or its command-line tools and macOS 13 or later.
 - **On iPhone or Apple TV**, open `Reefglass.xcodeproj` in Xcode and choose the iPhone or TV scheme and a simulator. [Device and remote controls](#run-on-iphone-or-apple-tv)
 
 ## Contribute
 
-Pick a change that fits the tools you have. Each issue includes a way to test the pull request.
+Pick a change that fits the tools you have. See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup, the five-minute browser smoke test, and PR guidelines. Each issue includes a way to test the pull request.
 
 - Looking for a first change? See the open [good first issue](https://github.com/opethlike/reefglass-aquarium/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) list.
 - Want something a bit bigger? See the open [help wanted](https://github.com/opethlike/reefglass-aquarium/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22) list.

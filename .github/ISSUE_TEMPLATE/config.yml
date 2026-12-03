@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Try Reefglass Live in Your Browser
+    url: https://opethlike.github.io/reefglass-aquarium/
+    about: Launch the offline WebGL saltwater coral reef simulator directly in your browser.

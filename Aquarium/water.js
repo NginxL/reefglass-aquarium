@@ -18,22 +18,45 @@ function makeWaterLoop(context){
   return buffer;
 }
 
+let recordingPromise;
+function loadWaterRecording(){
+  if(typeof reefWaterRecording!=='undefined')return Promise.resolve(reefWaterRecording);
+  if(typeof module!=='undefined')return Promise.resolve(require('./Art/water-recording.js'));
+  if(!recordingPromise){
+    recordingPromise=new Promise((resolve,reject)=>{
+      const script=document.createElement('script');
+      script.src='Art/water-recording.js';
+      script.onload=()=>typeof reefWaterRecording!=='undefined'
+        ?resolve(reefWaterRecording)
+        :reject(Error('Ocean recording did not initialize.'));
+      script.onerror=()=>{recordingPromise=null;reject(Error('Ocean recording could not be opened.'));};
+      document.head.append(script);
+    });
+  }
+  return recordingPromise;
+}
+
 function waterPlayer(){
   let context,gain,source,timer,wanted=false;
   return {
-    get playing(){return wanted && context?.state==='running';},
+    get playing(){return wanted && !!source && context?.state==='running';},
     async set(on){
       wanted=on;clearTimeout(timer);
       if(!context && !on)return;
       if(!context){
         context=new AudioContext();
         gain=context.createGain();gain.gain.value=0;gain.connect(context.destination);
-        source=context.createBufferSource();source.buffer=makeWaterLoop(context);
-        source.loop=true;source.connect(gain);source.start();
       }
       if(on){
-        await context.resume();
+        // Resume synchronously inside the user gesture before awaiting the lazy recording script.
+        const resumed=context.resume();
+        await loadWaterRecording();
+        await resumed;
         if(!wanted)return;
+        if(!source){
+          source=context.createBufferSource();source.buffer=makeWaterLoop(context);
+          source.loop=true;source.connect(gain);source.start();
+        }
       }
       const now=context.currentTime;
       gain.gain.setTargetAtTime(on ? 1 : 0,now,on ? 1.2 : .15);

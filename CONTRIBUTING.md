@@ -24,10 +24,18 @@ In your pull request, say which browser (and version) you tried and what you saw
 Install a current Node.js release, then run this command from the repository root on Linux, Windows, or macOS:
 
 ```sh
+npm test
+# or directly:
 node --test
 ```
 
 Node discovers the test files under [`Tests/`](Tests/) automatically. The browser preview and Node test suite do not require Apple hardware.
+
+## Claiming an issue & PR expectations
+
+- No need to wait for assignment — leave a short comment on the issue saying you are starting and try to open a draft or ready PR within 48 hours so issues stay available to others.
+- Keep `Aquarium/*.js` portable across browsers, Node.js tests, and Apple TV `JSContext` (guard browser-only globals in simulation modules), and preserve backwards compatibility with `Reef.restore()` saves.
+- If AI coding tools assisted with your PR, note that briefly and confirm you personally reviewed and manually verified the changes.
 
 ## Optional macOS checks
 
