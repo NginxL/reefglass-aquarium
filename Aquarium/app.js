@@ -187,7 +187,7 @@ function wake(){
   clearTimeout(idleTimer);document.body.classList.remove('idle');
   if(!quiet&&!desktop)traffic(false);
   idleTimer=setTimeout(()=>{
-    if(!quiet&&!desktop&&$('library').hidden&&!document.querySelector('button:focus-visible')&&!document.querySelector('button:hover')){
+    if(!quiet&&!desktop&&$('library').hidden&&!document.querySelector('button:focus-visible,select:focus-visible')&&!document.querySelector('button:hover,select:hover')&&!document.activeElement?.matches('select')){
       document.body.classList.add('idle');traffic(true);
     }
   },6700);
