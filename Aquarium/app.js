@@ -67,8 +67,7 @@ if(state.waterSound){
 }
 let group='fish',stage='mature';
 $('growth-note').textContent='Young fish grow to adult size over '+Reef.growthSeconds/3600+' hours while the reef runs.';
-const normalize=text=>text.toLowerCase().replace(/['’]/g,'').replace(/[-–]/g,' ');
-const searchable=Object.fromEntries(Object.entries(animals).map(([id,a])=>[id,normalize(a.name+' '+a.latin)]));
+const searchable=Object.fromEntries(Object.entries(animals).map(([id,a])=>[id,normalizeAnimalSearch(a.name+' '+a.latin)]));
 const pageSize=32;
 let matches=[],page=0,lastFilter,lastView;
 function refresh(){
@@ -76,7 +75,7 @@ function refresh(){
   $('population').textContent=state.drift && !reef.fish.length && !reef.inverts.length?'Awaiting the first visitor':
     reef.fish.length+' fish · '+reef.inverts.length+(reef.inverts.length===1?' invertebrate':' invertebrates');
   $('collection-total').textContent=$('population').textContent;
-  const query=normalize($('search-animals').value.trim());
+  const query=normalizeAnimalSearch($('search-animals').value);
   const filterKey=[group,query,$('reef-rating').value].join('|');
   const filterChanged=filterKey!==lastFilter;
   if(filterChanged){
