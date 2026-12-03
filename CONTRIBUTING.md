@@ -8,6 +8,17 @@ Reefglass works completely offline. Clone or download the repository, then open 
 
 Do not add external network requests or third-party dependencies, including development dependencies. Images, data, scripts, styles, fonts, and sounds used by the aquarium must remain available locally.
 
+## Five-minute browser smoke test
+
+For UI changes, run this quick manual check in one desktop browser. It is separate from the native checks below.
+
+1. Open [`Aquarium/index.html`](Aquarium/index.html) with the network off.
+2. Select **Add animals**, search for a species, and add it to your reef.
+3. Remove that animal again.
+4. Switch between **My Reef** and **Drifting Reef**.
+
+In your pull request, say which browser (and version) you tried and what you saw.
+
 ## Run the portable tests
 
 Install a current Node.js release, then run this command from the repository root on Linux, Windows, or macOS:
