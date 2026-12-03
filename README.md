@@ -6,7 +6,7 @@ Reefglass is an offline saltwater aquarium simulator for macOS, iPhone and Apple
 
 ## Try the aquarium
 
-- **In a desktop browser**, download and extract the source, then open `Aquarium/index.html`. Select **Add animals**, search for a species, and add it to your reef. The browser preview runs locally and needs no account or API key.
+- **In a desktop browser**, download and extract the source, then open `Aquarium/index.html`. Select **Add animals**, search for a species, and add it to your reef. The browser preview runs locally and needs no account or API key. The browser preview saves your tank in that browser's own storage for the current profile, not in the Mac app's `tank.json`, so the two saves are separate. It may not persist in private browsing or after you clear site data.
 - **On a Mac**, build the desktop app with `./build.sh`, then run `open Reefglass.app`. This requires Xcode or its command-line tools and macOS 13 or later.
 - **On iPhone or Apple TV**, open `Reefglass.xcodeproj` in Xcode and choose the iPhone or TV scheme and a simulator. [Device and remote controls](#run-on-iphone-or-apple-tv)
 
